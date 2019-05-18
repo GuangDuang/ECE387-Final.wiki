@@ -1,0 +1,1 @@
+What I did first is my GPS module. This will achieve my basic function of my project. 
