@@ -10,7 +10,7 @@ After solve the accelerometer, I tried to display these function on [LCD](https:
 
 Next one is send information to staff by NodeMcu. The biggest problem is transmit large amount of information from Arduino UNO to [NodeMcu](https://github.com/GuangDuang/ECE387-Final/wiki/WiFi-Module) which is WiFi module. At last, I solve that by make UNO and NodeMcu get information individually.
 
-Finally, I assemble them together and make a lot statement in code to make them work together. I also improve the UI and Control method that make user easy to use. Add a case on it to make it wearable. 
+Finally, I assemble them together and make a lot statement in code to make them work together. I also improve the UI and Control method that make user easy to use. Add a case on it to make it wearable. If a children or a elder people do not know how to use a smartphone. This will be a good way to let them use this device to monitoring. More safety and easy to use. 
 
 I did not add the heart beat sensor, because it will difficult to wear after add this Sensor.
 
