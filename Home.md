@@ -2,6 +2,8 @@
 
 You can see my demo video here: https://youtu.be/y7fvSopRX7c
 
-What I did first step is GPS Module
+What I did first step is [GPS](https://github.com/GuangDuang/ECE387-Final/wiki/GPS-Module) Module, because it will achieve my basic function: get the position of user.
+
+Then, I add accelerometer  
 
 
