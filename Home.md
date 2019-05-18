@@ -1,3 +1,5 @@
-Welcome to the ECE387-Final wiki!
+# Welcome to the ECE387-Final wiki!
 
-This project is an application in gym.
+You can see my demo video here: 
+
+
