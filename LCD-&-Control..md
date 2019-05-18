@@ -1,1 +1,1 @@
-1
+![lcd](https://github.com/GuangDuang/ECE387-Final/blob/master/lcd.jpg)# 
