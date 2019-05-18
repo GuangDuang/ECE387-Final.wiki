@@ -1,4 +1,4 @@
-What I did first is my GPS module. This will achieve my basic function of my project. 
+![gps](https://github.com/GuangDuang/ECE387-Final/blob/master/GPS.jpg)What I did first is my GPS module. This will achieve my basic function of my project. 
 
 I look at this tutorial to first est up my GPS module. - https://www.youtube.com/watch?v=bgOZLgaLa0g 
 
