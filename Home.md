@@ -12,6 +12,8 @@ Next one is send information to staff by NodeMcu. The biggest problem is transmi
 
 Finally, I assemble them together and make a lot statement in code to make them work together. I also improve the UI and [control](https://github.com/GuangDuang/ECE387-Final/wiki/LCD-&-Control.) method that make user easy to use. Add a case on it to make it wearable. If a children or a elder people do not know how to use a smartphone. This will be a good way to let them use this device to monitoring. More safety and easy to use. 
 
+To see [functions](https://github.com/GuangDuang/ECE387-Final/wiki/Functions) have...
+
 I did not add the heart beat sensor, because it will difficult to wear after add this Sensor.
 
 
